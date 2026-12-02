@@ -274,7 +274,7 @@
       demo: "App demo",
       rotate:
         "Rotate the phone. Use left and right arrow keys; Escape to reset.",
-      poster: "CourseHelper app demonstration: ",
+      poster: "Lectry app demonstration: ",
       today: "Today’s classes",
       organize: "Course organization",
       capture: "Lecture recording",
@@ -310,7 +310,7 @@
       reviewTools: "、测验与学习指南",
       demo: "功能演示",
       rotate: "转动手机。也可用左右方向键转动，Esc 复位。",
-      poster: "CourseHelper 操作演示：",
+      poster: "Lectry 操作演示：",
       today: "今天的课程",
       organize: "课程整理",
       capture: "课堂录音",
