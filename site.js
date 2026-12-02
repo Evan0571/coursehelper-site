@@ -19,7 +19,7 @@
     waitlistLabel: "邮箱地址",
     waitlistPlaceholder: "输入你的邮箱",
     waitlistButton: "加入候补名单",
-    waitlistConsent: "我同意收到 CourseHelper 上线通知邮件，也可以随时申请删除邮箱。",
+    waitlistConsent: "我同意收到 Lectry 上线通知邮件，也可以随时申请删除邮箱。",
     heroLine1: "少一点散乱。",
     heroLine2: "多一点理解。",
     heroDescription:
@@ -31,7 +31,7 @@
     gallerySummary: "抓住一节课的重点。",
     galleryFlashcards: "让学过的，留下来。",
     galleryReview: "找到适合你的复习方式。",
-    galleryCaption: "走进 CourseHelper · 示例课程与演示内容",
+    galleryCaption: "走进 Lectry · 示例课程与演示内容",
     exploreTitle: "学习的每一部分，都有归处。",
     tabOrganize: "安排课程",
     tabCapture: "留下课堂",
@@ -58,7 +58,7 @@
     detailBody3: "添加自己的课程前，可以先翻看示例课里的课堂笔记。",
     faqTitle: "开始前，<br>聊几个问题。",
     faqContact: "还有别的问题？",
-    faqQ1: "CourseHelper 适合谁？",
+    faqQ1: "Lectry 适合谁？",
     faqA1:
       "适合想把课程、课堂内容与复习放在一起的学生。中英文支持尤其适合身处英语授课环境、需要在两种语言之间理解和思考的留学生。",
     faqQ2: "一门课程里可以放些什么？",
@@ -68,15 +68,15 @@
     faqA3: "可以。获得许可后，在对应课次导入音频，也可以当场录音。支持本机转录的设备会将音频留在手机上，并把转录文字保存到你的账号。云端转录会上传一份音频，并使用云端转录额度。",
     faqQ6: "怎么对照课堂资料核实 AI 的回答？",
     faqA6: "回答引用了课堂资料时，点编号即可查看出处。如果原文可用，还可以打开对应的笔记、逐字稿或文件，读一读前后文。",
-    faqQ4: "怎样体验 CourseHelper？",
-    faqA4: "CourseHelper 正在准备上线。加入候补名单，上线时我们会发邮件通知。",
+    faqQ4: "怎样体验 Lectry？",
+    faqA4: "Lectry 正在准备上线。加入候补名单，上线时我们会发邮件通知。",
     faqA4Link: "加入候补名单",
     faqQ5: "在哪里了解隐私和账号信息？",
     faqA5:
       "隐私政策说明了数据、服务提供方与账号控制方式。账号或数据删除相关问题，也可以联系支持。",
     privacyLink: "阅读隐私政策",
     closingTitle: "给理解，<br>留一点空间。",
-    closingCta: "聊聊 CourseHelper",
+    closingCta: "聊聊 Lectry",
     footerSupport: "支持",
     footerPrivacy: "隐私政策",
     footerTerms: "使用条款",
@@ -315,12 +315,12 @@
     if (isMarketing) {
       document.title =
         lang === "zh"
-          ? "CourseHelper — 给理解，留一点空间。"
-          : "CourseHelper — Make room for understanding.";
+          ? "Lectry — 给理解，留一点空间。"
+          : "Lectry — Make room for understanding.";
       document.querySelector('meta[name="description"]').content =
         lang === "zh"
-          ? "课表、课堂、笔记与复习，终于放在一起。CourseHelper 为英语课堂中的学习与理解，提供专注的 iPhone 学习空间。"
-          : "Your courses, lectures, notes, and review. Finally together. CourseHelper brings the context of your classes into one calm study workspace for iPhone.";
+          ? "课表、课堂、笔记与复习，终于放在一起。Lectry 为英语课堂中的学习与理解，提供专注的 iPhone 学习空间。"
+          : "Your courses, lectures, notes, and review. Finally together. Lectry brings the context of your classes into one calm study workspace for iPhone.";
       document
         .querySelector('[data-gallery-direction="-1"]')
         .setAttribute(
